@@ -1,6 +1,6 @@
-## Hello, I'm Kefo Haine 🌊
-Hobbyist in software engineering under local artificial intelligence, natural in privacy brainstorming for security hardening and passionate in bringing old systems back to life.
-### Technical Resume 💻
-5+ years of experience since 2021 with major operating systems (Linux, macOS, ...), various coding languages (Java, C++, ...) and online services (Cloudflare, Tailscale, ...).
-### Where I see myself in 5 years 🧗‍♂️
-Leader and expert of self-hosted solutions by bundling cybersecurity, cryptography & cryptocurrency to evade capitalist corporations that promote bureaucracy.
+## Salut, c'est Kefo 🌊
+Ingénieur logiciel spécialisé dans l’intelligence artificielle locale, expert en réflexion sur la protection de la vie privée pour le renforcement de la sécurité, et passionné par la remise en état de systèmes anciens.
+### CV Technique 💻
+Plus de 5 ans d'expérience (depuis 2021) avec les principaux systèmes d’exploitation, divers langages de programmation et des services en ligne.
+### Où je me vois dans 5 ans 🧗‍♂️
+Expert en solutions auto-hébergées, combinant cybersécurité, cryptographie et cryptomonnaies pour échapper aux entreprises capitalistes qui favorisent la bureaucratie.
